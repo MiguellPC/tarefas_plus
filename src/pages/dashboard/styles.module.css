@@ -1,0 +1,117 @@
+.container {
+  width: 100%;
+
+  .content {
+    background-color: var(--background);
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    .contentForm {
+      max-width: 1024px;
+      width: 100%;
+      padding: 0 18px;
+      padding-bottom: 28px;
+      margin-top: 58px;
+
+      .title {
+        color: var(--foreground);
+        margin-bottom: 8px;
+      }
+
+      form {
+        .checkboxArea {
+          margin: 14px 0;
+
+          .checkbox {
+            width: 18px;
+            height: 18px;
+          }
+
+          label {
+            margin-left: 8px;
+            color: var(--foreground);
+          }
+        }
+
+        .button {
+          width: 100%;
+          border: none;
+          border-radius: 4px;
+          color: #fff;
+          background-color: #3183ff;
+          padding: 12px 0;
+          font-size: 18px;
+        }
+      }
+    }
+  }
+
+  .taskContainer {
+    color: #171717;
+    margin: 34px auto 0 auto;
+    padding: 20px;
+    width: 100%;
+    max-width: 1024px;
+    display: flex;
+    flex-direction: column;
+
+    h1 {
+      text-align: center;
+      font-size: 32px;
+      margin-bottom: 14px;
+    }
+
+    .task {
+      margin-bottom: 14px;
+      line-height: 150%;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      border: 1.5px solid #909090;
+      border-radius: 4px;
+      padding: 14px;
+
+      .tagContainer {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+        margin-bottom: 8px;
+
+        .tag {
+          background-color: #3283ff;
+          padding: 2px 6px;
+          color: #fff;
+          border-radius: 4px;
+          font-size: 12px;
+        }
+
+        .shareButton {
+          background: transparent;
+          border: none;
+          cursor: pointer;
+        }
+      }
+
+      .taskContent {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        width: 100%;
+
+        p {
+          white-space: pre-wrap;
+        }
+
+        .trashButton {
+          cursor: pointer;
+          background: transparent;
+          border: none;
+          margin: 0 8px;
+        }
+      }
+    }
+  }
+}
